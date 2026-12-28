@@ -9,7 +9,7 @@ jobs:
         run: echo "Welcome to first ever workflow"
   job02:
     runs-on : ubuntu-latest
-    steps:
+    steps: |
       - name: Git Repo Name
         run: 
           echo "${{github.repository}}"
